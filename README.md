@@ -1,6 +1,6 @@
 # Hey 👋, I'm Bhavish Yadav
 
-I'm a **Mechanical Engineering student** who's fallen in love with tech — especially **Cloud Security and Data Protection**.  
+I'm a **Mechanical Engineering student** interested in **Cloud Security and Data Protection**.  
 Right now, I'm learning Linux, exploring cloud platforms, and slowly building my way towards my first security-related projects.  
 
 ---
